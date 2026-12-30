@@ -289,9 +289,3 @@ Current verified status:
 | [docs/INTERVIEW_QUESTIONS_50.md](docs/INTERVIEW_QUESTIONS_50.md) | 50 tailored technical interview Q&As |
 | [docs/RESUME_BULLETS.md](docs/RESUME_BULLETS.md) | ATS-friendly resume entry, keywords, and 60-second pitch |
 
----
-
-## License
-
-This project is released under the **MIT License**.
-"# DocuMind" 
