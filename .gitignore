@@ -31,13 +31,14 @@ frontend/playwright-report/
 .vite/
 
 # Local storage & user uploads (never commit private documents)
-storage/
-uploads/
+/storage/
+/backend/storage/
+/uploads/
 *.pdf
 
 # AI model caches
-.cache/
-models/
+/.cache/
+/models/
 
 # Databases & Redis dumps
 *.db
