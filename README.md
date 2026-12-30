@@ -197,7 +197,7 @@ docker compose up -d
 ```powershell
 cd backend
 uv venv .venv --python 3.11
-uv pip install --python .venv\Scripts\python.exe -r requirements.txt
+uv pip install --python .venv\Scripts\python.exe --extra-index-url https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match -r requirements.txt
 .venv\Scripts\alembic.exe upgrade head
 .venv\Scripts\uvicorn.exe app.main:app --reload --host 127.0.0.1 --port 8000
 ```
