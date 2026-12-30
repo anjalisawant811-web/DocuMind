@@ -10,7 +10,6 @@
 [![Redis](https://img.shields.io/badge/Redis-7-DC382D?logo=redis&logoColor=white)](https://redis.io/)
 [![Ollama](https://img.shields.io/badge/Ollama-Local_LLM-000000)](https://ollama.com/)
 [![Tests](https://img.shields.io/badge/Pytest-42_passed_|_85%25_cov-2EA44F)](docs/TEST_REPORT.md)
-[![License](https://img.shields.io/badge/License-MIT-green)](#license)
 
 ---
 
@@ -289,9 +288,3 @@ Current verified status:
 | [docs/INTERVIEW_QUESTIONS_50.md](docs/INTERVIEW_QUESTIONS_50.md) | 50 tailored technical interview Q&As |
 | [docs/RESUME_BULLETS.md](docs/RESUME_BULLETS.md) | ATS-friendly resume entry, keywords, and 60-second pitch |
 
----
-
-## License
-
-This project is released under the **MIT License**.
-"# DocuMind" 
